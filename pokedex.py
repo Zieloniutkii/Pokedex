@@ -11,7 +11,7 @@ from PyQt5.QtMultimedia import QMediaContent, QMediaPlayer, QMediaPlaylist
 icon = "Media/pokedex.png"
 pixel_font = 'Media/PixelGame-R9AZe.otf'
 
-
+# lets say that  i've added new amazing code here
 class Pokemon:
     def __init__(self, data):
         self.id = data['id']
